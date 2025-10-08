@@ -1,0 +1,66 @@
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- PyCharm ----
+.idea/
+
+# ---- Editors ----
+.vscode/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.pyre/
+.python-version
+
+# ---- Virtual envs ----
+venv/
+.envrc
+
+# ---- Env / secrets ----
+.env
+*.env.local
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Coverage / testing ----
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.trx
+.pytest_cache/
+
+# ---- SQLite test DB ----
+travelscope_test.db
+*.sqlite3
+
+# ---- Alembic ----
+# Keep migrations/ and versions under VCS (do NOT ignore migration files).
+# We DO track migrations/script.py.mako and versions/*
+# Only ignore generic cache/temp:
+migrations/__pycache__/
+
+# ---- Docker ----
+# Keep Dockerfiles and compose files.
+# Ignore transient artifacts if any:
+docker/*.pid
+
+# ---- Misc ----
+*.swp
+*.swo
